@@ -45,3 +45,4 @@ Client-side cosmetic overlay — Vanguard has no reason to flag it.
 ## License
 
 MIT
+ 
